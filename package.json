@@ -1,0 +1,20 @@
+{
+  "name": "truck-hold-logistics",
+  "version": "1.0.0",
+  "description": "Deployable logistics hold management software for truck image uploads and hold reasons.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "logistics",
+    "truck",
+    "hold",
+    "fleet",
+    "uploads"
+  ],
+  "license": "MIT"
+}
